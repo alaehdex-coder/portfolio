@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#6e0b16">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+  <style>
+    :root { --crimson: #6e0b16; --paper: #ecebe9; --ink: #111; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100svh; padding: 14px;
+      background: var(--crimson); font-family: Inter, system-ui, sans-serif; color: var(--ink);
+      display: grid;
+    }
+    main {
+      border-radius: 22px; background: linear-gradient(180deg, #f3f2f0, #e4e2df);
+      display: grid; place-content: center; text-align: center; padding: 40px 20px; position: relative; overflow: hidden;
+    }
+    .big {
+      font-family: "Playfair Display", Georgia, serif; font-style: italic; line-height: .8;
+      font-size: clamp(140px, 30vw, 380px); margin: 0; color: #eeedeb;
+      text-shadow: -3px -3px 3px rgba(255,255,255,.95), 4px 6px 10px rgba(0,0,0,.14);
+    }
+    h1 { margin: 10px 0 8px; font-size: clamp(26px, 4vw, 44px); letter-spacing: -.03em; }
+    p { margin: 0 0 30px; color: #6c6a67; }
+    a {
+      justify-self: center; display: inline-block; padding: 15px 26px; border-radius: 999px;
+      background: var(--ink); color: #fff; text-decoration: none;
+      font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+      transition: background .3s;
+    }
+    a:hover { background: #b81d33; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="big" aria-hidden="true">404</p>
+    <h1>This page took a day off.</h1>
+    <p>The link may be broken, or the page may have moved.</p>
+    <a href="/">Back to portfolio</a>
+  </main>
+</body>
+</html>

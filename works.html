@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Works</title>
+  <meta name="description" content="Selected works — systems, web apps and interfaces, with full case studies.">
+  <meta name="theme-color" content="#6e0b16">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Selected Works — Portfolio">
+  <meta property="og:description" content="Systems, web apps and interfaces, with full case studies.">
+  <meta property="og:image" content="assets/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,800;0,900;1,400;1,600&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/works.css">
+</head>
+<body data-page="Works">
+
+  <div class="cursor" id="cursor"></div>
+  <div class="viewer" id="viewer" aria-hidden="true"><span>View</span></div>
+  <div class="peek" id="peek" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <nav class="tabs" aria-label="Primary">
+      <a href="index.html" class="tab"><span class="tab__dot"></span>Portfolio</a>
+      <a href="index.html#about" class="tab"><span class="tab__dot"></span>About</a>
+      <a href="works.html" class="tab is-active" aria-current="page"><span class="tab__dot"></span>Works</a>
+      <a href="#contact" class="tab"><span class="tab__dot"></span>Let's talk</a>
+    </nav>
+    <a href="#contact" class="topbar__status">
+      <span class="pulse"></span> Available for projects
+    </a>
+  </header>
+
+  <main class="sheet sheet--works">
+
+    <!-- ============ HEADER ============ -->
+    <section class="w-hero">
+      <div class="w-hero__light" aria-hidden="true"></div>
+
+      <p class="w-hero__crumb reveal"><a href="index.html">Portfolio</a> <span>/</span> Works</p>
+
+      <h1 class="w-hero__title">
+        <span class="line reveal">Selected</span>
+        <span class="line line--serif reveal"><em>works</em><sup id="workCount">(06)</sup></span>
+      </h1>
+
+      <div class="w-hero__foot">
+        <p class="w-hero__intro reveal">A collection of systems, products and interfaces I've designed and engineered — each one built to solve a real problem for a real business.</p>
+
+        <div class="filters reveal" role="tablist" aria-label="Filter projects">
+          <button class="chip is-active" data-filter="all">All</button>
+          <button class="chip" data-filter="Web App">Web App</button>
+          <button class="chip" data-filter="Systems">Systems</button>
+          <button class="chip" data-filter="Mobile">Mobile</button>
+          <button class="chip" data-filter="UI/UX">UI / UX</button>
+        </div>
+      </div>
+
+      <a href="#grid" class="badge" aria-label="Scroll to projects">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+          <text><textPath href="#circ">SCROLL TO EXPLORE · SELECTED WORKS · SCROLL TO EXPLORE · </textPath></text>
+        </svg>
+        <i>↓</i>
+      </a>
+    </section>
+
+    <!-- ============ GRID ============ -->
+    <section class="grid-wrap" id="grid">
+      <div class="pgrid" id="pgrid"></div>
+      <p class="empty" id="empty" hidden>No projects in this category yet — check back soon.</p>
+    </section>
+
+    <!-- ============ JOURNEY (horizontal scroll) ============ -->
+    <section class="journey" id="journey">
+      <div class="journey__pin">
+        <header class="journey__head">
+          <span class="eyebrow">The journey</span>
+          <h2 class="display">From first commit<br>to <em>full systems.</em></h2>
+        </header>
+        <div class="journey__track" id="track">
+          <article class="jcard">
+            <span class="jcard__year">2021</span>
+            <h3>First client</h3>
+            <p>A landing page for a local business turned into my first paid project — and a habit of over-delivering.</p>
+          </article>
+          <article class="jcard">
+            <span class="jcard__year">2022</span>
+            <h3>First full system</h3>
+            <p>Built an enrollment system end-to-end: database, backend, admin UI. Learned that real users break everything.</p>
+          </article>
+          <article class="jcard jcard--accent">
+            <span class="jcard__year">2023</span>
+            <h3>Going full-stack</h3>
+            <p>React, Node and TypeScript became home. Started designing the interfaces as seriously as the code.</p>
+          </article>
+          <article class="jcard">
+            <span class="jcard__year">2024</span>
+            <h3>Mobile &amp; commerce</h3>
+            <p>Shipped ordering and storefront apps handling real payments, real traffic and real deadlines.</p>
+          </article>
+          <article class="jcard">
+            <span class="jcard__year">2025</span>
+            <h3>Systems at scale</h3>
+            <p>ERP modules and face-recognition attendance running every day for whole teams.</p>
+          </article>
+          <article class="jcard jcard--dark">
+            <span class="jcard__year">2026</span>
+            <h3>Your project?</h3>
+            <p>The next chapter is open. Let's make it the most interesting one yet.</p>
+            <a href="#contact" class="jcard__link">Start a project →</a>
+          </article>
+        </div>
+        <div class="journey__bar"><i id="jbar"></i></div>
+      </div>
+    </section>
+
+    <!-- ============ INDEX LIST ============ -->
+    <section class="index" id="index">
+      <header class="section-head reveal">
+        <span class="eyebrow">Full index</span>
+        <h2 class="display">Everything, <em>at a glance.</em></h2>
+      </header>
+      <div class="ilist" id="ilist" role="list"></div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="next" id="contact">
+      <p class="next__label">Got something in mind?</p>
+      <a href="mailto:hello@example.com" data-field-href="email" class="next__link">
+        <span class="next__track">
+          <span>Let's build yours</span><b>✦</b><span>Let's build yours</span><b>✦</b><span>Let's build yours</span><b>✦</b><span>Let's build yours</span><b>✦</b>
+        </span>
+      </a>
+      <div class="next__row">
+        <a href="index.html" class="btn magnetic"><span>Back to portfolio</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>© <span data-year></span> <span data-field="name">Your Name</span></span>
+      <span class="footer__built">Designed &amp; built by <span data-field="name">Your Name</span></span>
+      <a href="#" class="footer__top">Back to top ↑</a>
+    </footer>
+  </main>
+
+  <!-- ============ CASE STUDY MODAL ============ -->
+  <dialog class="case-modal" id="modal" aria-labelledby="mTitle">
+    <div class="case-modal__inner">
+      <button class="case-modal__close" id="mClose" aria-label="Close">✕</button>
+      <div class="case-modal__cover" id="mCover"></div>
+      <div class="case-modal__body">
+        <p class="case-modal__meta" id="mMeta"></p>
+        <h2 id="mTitle"></h2>
+        <p class="case-modal__lead" id="mLead"></p>
+        <div class="case-modal__cols">
+          <div class="gpr" id="mGpr"></div>
+          <div>
+            <ul class="metrics" id="mMetrics"></ul>
+            <h4 class="case-modal__h">Stack</h4>
+            <ul class="stack" id="mStack"></ul>
+          </div>
+        </div>
+        <button class="case-modal__next" id="mNext">Next project <span id="mNextName"></span> →</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="assets/js/works.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" width="400" height="520">
+  <defs>
+    <linearGradient id="blazer" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2c2c2f"/>
+      <stop offset="1" stop-color="#0c0c0d"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e4e2df"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1f1c"/>
+      <stop offset="1" stop-color="#120d0c"/>
+    </linearGradient>
+    <linearGradient id="hairShine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="skin" cx=".45" cy=".4" r=".7">
+      <stop offset="0" stop-color="#f3d6c3"/>
+      <stop offset="1" stop-color="#d9b39b"/>
+    </radialGradient>
+    <linearGradient id="neck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c99f88"/>
+      <stop offset=".4" stop-color="#e2c0aa"/>
+    </linearGradient>
+    <radialGradient id="blush" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#e58a8a" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#e58a8a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- hair, back layer (long, past shoulders) -->
+  <path d="M118 150 C 110 80, 160 48, 202 48 C 248 48, 292 80, 284 156 C 292 230, 300 300, 312 372 C 280 392, 240 396, 200 392 C 160 396, 120 392, 88 372 C 102 300, 110 230, 118 150 Z" fill="url(#hair)"/>
+
+  <!-- neck -->
+  <path d="M176 254 H224 V318 C 212 330, 188 330, 176 318 Z" fill="url(#neck)"/>
+
+  <g transform="translate(0 -28)">
+  <!-- blazer / shoulders -->
+  <path d="M52 560 C 54 404, 92 350, 200 338 C 308 350, 346 404, 348 560 Z" fill="url(#blazer)"/>
+  <!-- white shirt + open collar -->
+  <path d="M164 340 L200 432 L236 340 C 222 334, 178 334, 164 340 Z" fill="url(#shirt)"/>
+  <path d="M164 340 L186 384 L170 392 L150 350 Z" fill="#f4f3f1"/>
+  <path d="M236 340 L214 384 L230 392 L250 350 Z" fill="#f4f3f1"/>
+  <!-- lapels -->
+  <path d="M150 350 L200 448 L176 470 L120 372 Z" fill="#1b1b1d"/>
+  <path d="M250 350 L200 448 L224 470 L280 372 Z" fill="#1b1b1d"/>
+  <!-- pendant -->
+  <path d="M182 344 Q200 372 218 344" fill="none" stroke="#c9a46a" stroke-width="1.6"/>
+  <circle cx="200" cy="372" r="4" fill="#b81d33" stroke="#c9a46a" stroke-width="1.4"/>
+  </g>
+
+  <!-- face (soft oval) -->
+  <path d="M146 160 C 146 112, 172 92, 200 92 C 228 92, 254 112, 254 160 C 254 212, 240 250, 218 266 C 210 272, 190 272, 182 266 C 160 250, 146 212, 146 160 Z" fill="url(#skin)"/>
+  <!-- earrings -->
+  <circle cx="148" cy="200" r="4" fill="#c9a46a"/>
+  <circle cx="252" cy="200" r="4" fill="#c9a46a"/>
+
+  <!-- brows -->
+  <path d="M164 160 Q177 152 191 158" fill="none" stroke="#2a1f1c" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M209 158 Q223 152 236 160" fill="none" stroke="#2a1f1c" stroke-width="3.4" stroke-linecap="round"/>
+  <!-- eyes -->
+  <path d="M166 178 Q178 169 190 178 Q178 184 166 178 Z" fill="#fff"/>
+  <path d="M210 178 Q222 169 234 178 Q222 184 210 178 Z" fill="#fff"/>
+  <circle cx="178" cy="177" r="4.6" fill="#2b1d17"/>
+  <circle cx="222" cy="177" r="4.6" fill="#2b1d17"/>
+  <circle cx="179.5" cy="175.5" r="1.4" fill="#fff"/>
+  <circle cx="223.5" cy="175.5" r="1.4" fill="#fff"/>
+  <path d="M164 177 Q178 166 192 176" fill="none" stroke="#1a1210" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M208 176 Q222 166 236 177" fill="none" stroke="#1a1210" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- nose -->
+  <path d="M200 186 Q197 206 192 214 Q200 219 208 214" fill="none" stroke="#b98a73" stroke-width="2" stroke-linecap="round"/>
+  <!-- blush -->
+  <ellipse cx="168" cy="212" rx="16" ry="10" fill="url(#blush)"/>
+  <ellipse cx="232" cy="212" rx="16" ry="10" fill="url(#blush)"/>
+  <!-- lips: confident soft smile -->
+  <path d="M184 234 Q192 229 200 232 Q208 229 216 234 Q208 244 200 244 Q192 244 184 234 Z" fill="#a3253a"/>
+  <path d="M184 234 Q200 238 216 234" fill="none" stroke="#7a1828" stroke-width="1.2"/>
+
+  <!-- front hair: side-swept part framing the face -->
+  <path d="M146 166 C 140 112, 168 80, 208 80 C 244 80, 266 106, 262 168 C 256 140, 240 118, 214 110 C 196 128, 170 140, 146 166 Z" fill="url(#hair)"/>
+  <path d="M146 166 C 138 220, 144 290, 132 350 C 122 330, 118 260, 126 196 C 130 176, 138 168, 146 166 Z" fill="url(#hair)"/>
+  <path d="M262 168 C 268 226, 260 292, 272 352 C 284 330, 288 262, 280 198 C 276 178, 270 170, 262 168 Z" fill="url(#hair)"/>
+  <path d="M168 92 C 190 78, 230 80, 250 100" fill="none" stroke="url(#hairShine)" stroke-width="10" stroke-linecap="round"/>
+
+  <text x="200" y="500" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" letter-spacing="3" fill="#ffffff" opacity=".6">ADD YOUR PHOTO</text>
+</svg>

@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Full-stack developer portfolio — systems, products and interfaces built to work in the real world.">
+  <meta name="theme-color" content="#6e0b16">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Portfolio — Full-Stack Developer">
+  <meta property="og:description" content="Systems, products and interfaces built to work in the real world.">
+  <meta property="og:image" content="assets/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,800;0,900;1,400;1,600&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Intro loader -->
+  <div class="loader" id="loader">
+    <div class="loader__word" aria-hidden="true">
+      <span>p</span><span>o</span><span>r</span><span>t</span><span>f</span><span>o</span><span>l</span><span>i</span><span>o</span>
+    </div>
+    <div class="loader__bar"><i></i></div>
+  </div>
+
+  <!-- Custom cursor (desktop) -->
+  <div class="cursor" id="cursor"></div>
+
+  <!-- Folder-tab navigation -->
+  <header class="topbar">
+    <nav class="tabs" aria-label="Primary">
+      <a href="#home" class="tab is-active" data-tab="home"><span class="tab__dot"></span>Portfolio</a>
+      <a href="#about" class="tab" data-tab="about"><span class="tab__dot"></span>About</a>
+      <a href="#works" class="tab" data-tab="works"><span class="tab__dot"></span>Works</a>
+      <a href="#contact" class="tab" data-tab="contact"><span class="tab__dot"></span>Let's talk</a>
+    </nav>
+    <a href="#contact" class="topbar__status">
+      <span class="pulse"></span> Available for projects
+    </a>
+  </header>
+
+  <main class="sheet">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" data-section="home">
+      <div class="hero__light" aria-hidden="true"></div>
+
+      <h1 class="hero__word" aria-label="Portfolio">
+        <span class="hero__word-inner">portfolio</span>
+      </h1>
+
+      <figure class="hero__figure">
+        <img src="assets/img/hero.webp" alt="Portrait" class="hero__img" fetchpriority="high"
+             onerror="this.onerror=null;this.src='assets/img/placeholder-portrait.svg'">
+      </figure>
+
+      <div class="hero__sign">
+        <p class="hero__by">by <span data-field="name">Your Name</span></p>
+        <p class="hero__roles">Full-Stack Developer <i>·</i> Systems <i>·</i> UI Engineering</p>
+      </div>
+
+      <div class="hero__meta">
+        <span>Based in the Philippines</span>
+        <span>©<span data-year></span></span>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Scroll down">
+        <span>Scroll</span><i></i>
+      </a>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>React</span><b>✦</b><span>TypeScript</span><b>✦</b><span>Node.js</span><b>✦</b><span>PHP / Laravel</span><b>✦</b><span>MySQL</span><b>✦</b><span>Python</span><b>✦</b><span>UI / UX</span><b>✦</b><span>REST APIs</span><b>✦</b>
+        <span>React</span><b>✦</b><span>TypeScript</span><b>✦</b><span>Node.js</span><b>✦</b><span>PHP / Laravel</span><b>✦</b><span>MySQL</span><b>✦</b><span>Python</span><b>✦</b><span>UI / UX</span><b>✦</b><span>REST APIs</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about" data-section="about">
+      <div class="about__deco" aria-hidden="true">
+        <div class="deco-laptop"><i></i></div>
+      </div>
+
+      <div class="about__head reveal">
+        <h2 class="display">The <em>ace</em> you need.</h2>
+        <p class="kicker">Part engineer. Part designer. Entirely invested in building<br>software that people actually enjoy using.</p>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__copy">
+          <p class="lead reveal">I'm <strong data-field="first">YOU</strong>. I have a thing for big ideas — especially the ones that sound a little unreasonable at first. What I love even more is figuring out how to make those ideas <u>work in the real world</u>.</p>
+
+          <p class="about__label reveal">And I bring that thinking into the work through:</p>
+
+          <div class="services">
+            <article class="svc svc--ink reveal">
+              <span class="svc__no">01</span>
+              <h3>Full-Stack Development</h3>
+              <p>From database schema to the last pixel — apps that are fast, secure and built to scale.</p>
+            </article>
+            <article class="svc svc--crimson reveal">
+              <span class="svc__no">02</span>
+              <h3>UI / UX Engineering</h3>
+              <p>Interfaces with intent. Clear flows, sharp details, zero generic templates.</p>
+            </article>
+            <article class="svc svc--wine reveal">
+              <span class="svc__no">03</span>
+              <h3>Systems &amp; Automation</h3>
+              <p>ERP, inventory and monitoring tools that replace spreadsheets and late nights.</p>
+            </article>
+            <article class="svc svc--steel reveal">
+              <span class="svc__no">04</span>
+              <h3>Performance &amp; Reliability</h3>
+              <p>Audits, optimisation and hardening so production stays calm.</p>
+            </article>
+          </div>
+
+          <p class="reveal"><strong>I like getting involved in both the thinking and the making.</strong> From the first whiteboard sketch to the tiny detail that makes it all come together.</p>
+          <p class="muted reveal">Because I don't want to create something that only looks impressive in a portfolio. I want to build work that makes sense for the business — and keeps working long after launch.</p>
+        </div>
+
+        <figure class="about__photo reveal">
+          <img src="assets/img/about.webp" alt="Portrait seated in an office chair" loading="lazy"
+               onerror="this.onerror=null;this.src='assets/img/placeholder-portrait.svg'">
+          <figcaption class="sticker">
+            <span class="sticker__num" data-count="5" data-suffix="+">0</span>
+            <span>years<br>shipping</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="stats reveal">
+        <div><b data-count="40" data-suffix="+">0</b><span>Projects delivered</span></div>
+        <div><b data-count="25" data-suffix="+">0</b><span>Happy clients</span></div>
+        <div><b data-count="99" data-suffix="%">0</b><span>Uptime on systems</span></div>
+        <div><b data-count="12" data-suffix="">0</b><span>Tools in daily use</span></div>
+      </div>
+    </section>
+
+    <!-- ============ WORKS ============ -->
+    <section class="works" id="works" data-section="works">
+      <div class="works__bgicon" aria-hidden="true">&lt;/&gt;</div>
+
+      <header class="section-head reveal">
+        <span class="eyebrow">Selected works</span>
+        <h2 class="display">Built to <em>perform.</em></h2>
+      </header>
+
+      <!-- Case 01 -->
+      <article class="case">
+        <div class="case__index reveal">01</div>
+        <div class="case__body">
+          <header class="case__title reveal">
+            <h3>Stock Monitoring System</h3>
+            <p>Retail operations · React · Node · MySQL</p>
+          </header>
+
+          <div class="ba reveal">
+            <div class="ba__card ba__card--before">
+              <span class="ba__tag">Before</span>
+              <div class="mock mock--sheet">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <p>Manual counts in spreadsheets, end-of-day surprises.</p>
+            </div>
+            <svg class="ba__arrow" viewBox="0 0 120 60" aria-hidden="true"><path d="M5 40 C 35 5, 70 5, 110 30" /><path d="M98 18 L110 30 L95 36" /></svg>
+            <div class="ba__card ba__card--after">
+              <span class="ba__tag ba__tag--on">After</span>
+              <div class="mock mock--dash">
+                <div class="mock__kpis"><i></i><i></i><i></i></div>
+                <div class="mock__chart"><i style="--h:40%"></i><i style="--h:65%"></i><i style="--h:50%"></i><i style="--h:80%"></i><i style="--h:70%"></i><i style="--h:95%"></i></div>
+              </div>
+              <p>Live per-shift stock, variance alerts, one-click reports.</p>
+            </div>
+          </div>
+
+          <div class="case__grid">
+            <div class="gpr reveal">
+              <h4>The gap:</h4>
+              <p>Stock was tracked across online and offline channels with no single source of truth. Variances were found <strong>days too late</strong> to do anything about them.</p>
+              <h4>The perspective:</h4>
+              <p>This wasn't a spreadsheet problem — it was a <strong>visibility problem</strong>. People needed to see the numbers while the shift was still happening.</p>
+              <h4>The response:</h4>
+              <p>A shift-based monitoring system with manual-count audits, automatic variance detection and a full change log — built around how the team <strong>actually works</strong>.</p>
+            </div>
+            <ul class="metrics reveal">
+              <li><b>−80%</b><span>time on daily reports</span></li>
+              <li><b>3×</b><span>faster variance detection</span></li>
+              <li><b>100%</b><span>audit trail coverage</span></li>
+              <li><b>0</b><span>spreadsheets left</span></li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case 02 -->
+      <article class="case">
+        <div class="case__index reveal">02</div>
+        <div class="case__body">
+          <header class="case__title reveal">
+            <h3>Face-Recognition Attendance</h3>
+            <p>Workforce · Python · Flask · OpenCV</p>
+          </header>
+
+          <div class="case__grid case__grid--flip">
+            <ul class="metrics reveal">
+              <li><b>&lt;1s</b><span>check-in time</span></li>
+              <li><b>99.2%</b><span>match accuracy</span></li>
+              <li><b>0</b><span>buddy punches</span></li>
+              <li><b>24/7</b><span>kiosk uptime</span></li>
+            </ul>
+            <div class="gpr reveal">
+              <h4>The gap:</h4>
+              <p>Paper logbooks and shared PINs made attendance <strong>easy to fake</strong> and painful to reconcile at payroll.</p>
+              <h4>The perspective:</h4>
+              <p>Accuracy matters more than novelty. A system that's wrong 1 in 50 times is worse than no system at all.</p>
+              <h4>The response:</h4>
+              <p>A kiosk with quality gating, multi-frame consensus and liveness checks — tuned on real lighting, real faces and <strong>real queues</strong>.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case 03 -->
+      <article class="case">
+        <div class="case__index reveal">03</div>
+        <div class="case__body">
+          <header class="case__title reveal">
+            <h3>Business ERP Suite</h3>
+            <p>Inventory · Sales · Purchasing · HR</p>
+          </header>
+
+          <div class="case__grid">
+            <div class="gpr reveal">
+              <h4>The gap:</h4>
+              <p>Five departments, five disconnected tools, and nobody trusted the totals.</p>
+              <h4>The perspective:</h4>
+              <p>One business deserves one system — with roles, permissions and data that <strong>agree with each other</strong>.</p>
+              <h4>The response:</h4>
+              <p>A modular ERP with a clean, keyboard-friendly UI, real-time dashboards and an architecture ready for the next five modules.</p>
+            </div>
+            <ul class="metrics reveal">
+              <li><b>5→1</b><span>tools consolidated</span></li>
+              <li><b>−60%</b><span>admin hours / week</span></li>
+              <li><b>12</b><span>modules shipped</span></li>
+              <li><b>2.1s→0.4s</b><span>avg. page load</span></li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <div class="works__more reveal">
+        <a href="works.html" class="btn btn--dark magnetic">
+          <span>See all projects</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS / FLIP ============ -->
+    <section class="process">
+      <header class="section-head section-head--light reveal">
+        <span class="eyebrow">How I work</span>
+        <h2 class="display">Three moves. <em>No guesswork.</em></h2>
+      </header>
+
+      <div class="flips">
+        <div class="flip reveal" tabindex="0">
+          <div class="flip__inner">
+            <div class="flip__face flip__front">
+              <span class="flip__no">01</span>
+              <h3>Discover</h3>
+              <span class="flip__hint">↻ Hover to flip</span>
+            </div>
+            <div class="flip__face flip__back">
+              <h3>Discover</h3>
+              <p>I dig into the business, the users and the numbers before writing a single line. The right problem beats the clever solution.</p>
+            </div>
+          </div>
+        </div>
+        <div class="flip reveal" tabindex="0">
+          <div class="flip__inner">
+            <div class="flip__face flip__front">
+              <span class="flip__no">02</span>
+              <h3>Design &amp; Build</h3>
+              <span class="flip__hint">↻ Hover to flip</span>
+            </div>
+            <div class="flip__face flip__back">
+              <h3>Design &amp; Build</h3>
+              <p>Prototype fast, validate early, then engineer it properly — clean architecture, tests and a UI with taste.</p>
+            </div>
+          </div>
+        </div>
+        <div class="flip reveal" tabindex="0">
+          <div class="flip__inner">
+            <div class="flip__face flip__front">
+              <span class="flip__no">03</span>
+              <h3>Launch &amp; Grow</h3>
+              <span class="flip__hint">↻ Hover to flip</span>
+            </div>
+            <div class="flip__face flip__back">
+              <h3>Launch &amp; Grow</h3>
+              <p>Ship with monitoring in place, measure what matters and keep improving after go-live. I don't disappear at deploy.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta" id="contact" data-section="contact">
+      <div class="cta__media" aria-hidden="true">
+        <img src="assets/img/cta.webp" alt="" loading="lazy" onerror="this.remove()">
+        <span class="cta__ghost" data-field="initials">YN</span>
+      </div>
+      <div class="cta__content reveal">
+        <h2>Your <span class="pill">idea</span> has potential.<br>Let's give it a production build.</h2>
+        <p>If you're serious about building a product that turns your expertise into efficiency, revenue and growth — I'd love to be part of it.</p>
+        <a href="mailto:hello@example.com" class="btn magnetic" data-field-href="email">
+          <span>Let's talk business</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <ul class="socials">
+          <li><a href="#" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>© <span data-year></span> <span data-field="name">Your Name</span></span>
+      <span class="footer__built">Designed &amp; built by <span data-field="name">Your Name</span></span>
+      <a href="#home" class="footer__top">Back to top ↑</a>
+    </footer>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html> 
+
+
